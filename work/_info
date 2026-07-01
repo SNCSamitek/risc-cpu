@@ -1,0 +1,423 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Sam/Documents/Projects/risc_cpu
+Ealu
+Z1 w1782943517
+Z2 DPx4 work 7 alu_pkg 0 22 fE_n4kdK5:8?O[XaFdHfk1
+Z3 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z4 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z5 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z6 8alu.vhd
+Z7 Falu.vhd
+l0
+L6
+VGo`d<hYDb_9TJJ>T0gzlF1
+!s100 a[]n8eA88YkQSQ:bg[=W42
+Z8 OV;C;10.5b;63
+32
+Z9 !s110 1782946145
+!i10b 1
+Z10 !s108 1782946145.000000
+Z11 !s90 alu.vhd|alu_pkg.vhd|control_unit.vhd|cpu.vhd|fetch_unit.vhd|fet_pkg.vhd|instr_decoder.vhd|memory.vhd|reg_file.vhd|
+Z12 !s107 reg_file.vhd|memory.vhd|instr_decoder.vhd|fet_pkg.vhd|fetch_unit.vhd|cpu.vhd|control_unit.vhd|alu_pkg.vhd|alu.vhd|
+!i113 1
+Z13 tExplicit 1 CvgOpt 0
+Abev
+R2
+R3
+R4
+R5
+Z14 DEx4 work 3 alu 0 22 Go`d<hYDb_9TJJ>T0gzlF1
+l15
+L13
+Z15 VWLeInGRi83Z6S_OAFeKIC0
+Z16 !s100 VnMZBfYPEoe]cjnP9<_=@1
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Palu_pkg
+R4
+R5
+w1782853839
+R0
+8alu_pkg.vhd
+Falu_pkg.vhd
+l0
+L4
+VfE_n4kdK5:8?O[XaFdHfk1
+!s100 GU^1kGTe=EXD1e>G0ESk43
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Econtrol_unit
+Z17 w1782941458
+R2
+Z18 DPx4 work 7 fet_pkg 0 22 4XaOf6cIOUMZI0P<z6a0O2
+R3
+R4
+R5
+R0
+Z19 8control_unit.vhd
+Z20 Fcontrol_unit.vhd
+l0
+L8
+V^@RSMOLb[eV=_DPXM6MA=0
+!s100 3i0k:oXB>bM9L[gPiUz;n3
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Abev
+R2
+R18
+R3
+R4
+R5
+Z21 DEx4 work 12 control_unit 0 22 ^@RSMOLb[eV=_DPXM6MA=0
+l21
+L19
+Z22 VMbXhXWnj5<NPk1zPAJJC53
+Z23 !s100 h9<c:8c>fNOYaMO18d7UZ2
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Ecpu
+Z24 w1782944527
+R3
+R4
+R5
+R0
+Z25 8cpu.vhd
+Z26 Fcpu.vhd
+l0
+L5
+VINkl0khfGHO03?5BihYM81
+!s100 [XX0]gC=]?=?mj:Y1Ai<A0
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Astruct
+R21
+R18
+Z27 DEx4 work 10 fetch_unit 0 22 T@T1]e_CnQzObh@7`aQ;Y1
+Z28 DEx4 work 6 memory 0 22 Kcj9@PYUMo[oYzS]W^]mz0
+Z29 DEx4 work 13 instr_decoder 0 22 O2>SMDEQdoJk1P=0`YYm=3
+Z30 DEx4 work 8 reg_file 0 22 V:Jkz_^YWnnjI:[h:KXaE1
+R2
+R14
+R3
+R4
+R5
+Z31 DEx4 work 3 cpu 0 22 INkl0khfGHO03?5BihYM81
+l50
+L9
+Z32 VK1L=V[F0ifDS3P3ES_MEW0
+Z33 !s100 [PK_C<cOeaSzcN5`Rnc?n0
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Pfet_pkg
+R4
+R5
+w1782749172
+R0
+8fet_pkg.vhd
+Ffet_pkg.vhd
+l0
+L4
+V4XaOf6cIOUMZI0P<z6a0O2
+!s100 I><zAPVkXkC1_SDIZMgGj1
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Efetch_unit
+Z34 w1782944620
+R2
+R18
+R3
+R4
+R5
+R0
+Z35 8fetch_unit.vhd
+Z36 Ffetch_unit.vhd
+l0
+L7
+VT@T1]e_CnQzObh@7`aQ;Y1
+!s100 `T:4aN5O=7YQg6_[MUFDo1
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Abev
+R28
+R2
+R18
+R3
+R4
+R5
+R27
+l18
+L15
+Z37 VIdW50IFYEM<:[?YoF=kM40
+Z38 !s100 j^aUJGc;I0;?M8@mBG5:72
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Einstr_decoder
+Z39 w1782854981
+R3
+R4
+R5
+R0
+Z40 8instr_decoder.vhd
+Z41 Finstr_decoder.vhd
+l0
+L6
+VO2>SMDEQdoJk1P=0`YYm=3
+!s100 jTkXk]L0[3@BEh8i5na2z0
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Abev
+R3
+R4
+R5
+R29
+l18
+L16
+Z42 VSO4b[?_`d;FUDHWNMeoKA2
+Z43 !s100 XXDVc1NEe=_L;JD5alcR>0
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Ememory
+Z44 w1782946133
+R3
+R4
+R5
+R0
+Z45 8memory.vhd
+Z46 Fmemory.vhd
+l0
+L6
+VKcj9@PYUMo[oYzS]W^]mz0
+!s100 0]4:hSO3JLMDcPjGRWK?Z2
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Abev
+R3
+R4
+R5
+R28
+l18
+L13
+VLLifST5gA_:U^_a:gaXdO1
+!s100 f<<@3b?mJjLYhBf6hgYN>1
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Ereg_alu
+Z47 w1782675967
+R3
+R4
+R5
+R0
+Z48 8reg_alu.vhd
+Z49 Freg_alu.vhd
+l0
+L5
+VO6LgIjjPUheRb?<KcC2QO2
+!s100 YG:3WF[]l@1VCGQfcd9f?2
+R8
+32
+Z50 !s110 1782676635
+!i10b 1
+Z51 !s108 1782676635.000000
+Z52 !s90 alu.vhd|reg_alu.vhd|reg_file.vhd|
+Z53 !s107 reg_file.vhd|reg_alu.vhd|alu.vhd|
+!i113 1
+R13
+Abev
+R30
+R3
+R4
+R5
+DEx4 work 7 reg_alu 0 22 O6LgIjjPUheRb?<KcC2QO2
+l22
+L15
+VFILH9o;Qh:kabKOBm3ll50
+!s100 V2iLb7>Ze?PSo3>1L<HlK0
+R8
+32
+R50
+!i10b 1
+R51
+R52
+R53
+!i113 1
+R13
+Ereg_file
+Z54 w1782945750
+R3
+R4
+R5
+R0
+Z55 8reg_file.vhd
+Z56 Freg_file.vhd
+l0
+L6
+VV:Jkz_^YWnnjI:[h:KXaE1
+!s100 e8J4M^_VzBS]DO4U=^K]h0
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Abev
+R3
+R4
+R5
+R30
+l21
+L14
+VG:E^[SbNF;EPMl=bWT5KJ0
+!s100 7;baGjCniAo1:<3`j`J2e1
+R8
+32
+!s110 1782946146
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+Ereg_tester
+Z57 w1782673531
+R3
+R4
+R5
+R0
+R48
+R49
+l0
+L5
+V@<l_eS[CzIWmiQ8X5jD703
+!s100 VK4XAhb<9zU_j[IL`f=Rh1
+R8
+32
+Z58 !s110 1782673584
+!i10b 1
+Z59 !s108 1782673584.000000
+R52
+R53
+!i113 1
+R13
+Abev
+DEx4 work 3 alu 0 22 9K8Ec_OOzg=1c?LO_KR@T1
+R30
+R3
+R4
+R5
+DEx4 work 10 reg_tester 0 22 @<l_eS[CzIWmiQ8X5jD703
+l16
+L12
+VI5OP_8>bgScQ6UlEI2<C>0
+!s100 181[fdE51Z]UbCjgIR<iH2
+R8
+32
+R58
+!i10b 1
+R59
+R52
+R53
+!i113 1
+R13

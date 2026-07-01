@@ -1,0 +1,65 @@
+# vsim -do "do/cpu.do" work.cpu 
+# Start time: 15:39:28 on Jul 01,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.alu_pkg
+# Loading work.fet_pkg
+# Loading work.cpu(struct)
+# Loading work.alu(bev)
+# Loading work.reg_file(bev)
+# Loading work.instr_decoder(bev)
+# Loading work.memory(bev)
+# Loading work.fetch_unit(bev)
+# Loading work.control_unit(bev)
+# do do/cpu.do
+# End time: 15:39:31 on Jul 01,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.cpu 
+# Start time: 15:39:31 on Jul 01,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.alu_pkg
+# Loading work.fet_pkg
+# Loading work.cpu(struct)
+# Loading work.alu(bev)
+# Loading work.reg_file(bev)
+# Loading work.instr_decoder(bev)
+# Loading work.memory(bev)
+# Loading work.fetch_unit(bev)
+# Loading work.control_unit(bev)
+# hexadecimal
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/fetch_unit_inst/memory
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/fetch_unit_inst/memory
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/fetch_unit_inst/memory
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/fetch_unit_inst/memory
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/memory_inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/memory_inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/memory_inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/memory_inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/register_file_inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /cpu/register_file_inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 5  Instance: /cpu/memory_inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 5  Instance: /cpu/memory_inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 5  Instance: /cpu/memory_inst
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 5  Instance: /cpu/memory_inst
+write list -window .main_pane.list.interior.cs.body C:/Users/Sam/Desktop/list.lst
+# End time: 15:42:20 on Jul 01,2026, Elapsed time: 0:02:49
+# Errors: 0, Warnings: 14
