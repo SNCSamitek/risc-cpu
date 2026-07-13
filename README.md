@@ -98,17 +98,6 @@ launch_runs impl_1 -to_step write_bitstream
 wait_on_run impl_1
 ```
 
-Once you've run synthesis and implementation for your target part, drop your actual numbers in here:
-
-| Resource | Used | Available | Utilization |
-|---|---|---|---|
-| LUTs | — | — | — |
-| Flip-Flops | — | — | — |
-| BRAM | — | — | — |
-| Fmax | — | — | — |
-
-*(Left blank intentionally — fill in with your real `utilization_synth.rpt` / `timing_summary.rpt` numbers after running the flow above on your target board.)*
-
 ## 🚧 Roadmap
 
 - [ ] Wire up actual MUL/DIV/REM datapath logic in the ALU (opcodes are reserved, implementation pending)
