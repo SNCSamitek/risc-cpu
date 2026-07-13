@@ -19,7 +19,7 @@
 
 The whole datapath below is generated directly from the actual signal wiring in `cpu.vhd` — not a generic textbook diagram.
 
-![RISC-V single-cycle datapath](docs/datapath.svg)
+![RISC-V single-cycle datapath](datapath.svg)
 
 ## ✨ Features
 
@@ -85,26 +85,6 @@ To reproduce:
 vsim -do do/cpu.do
 ```
 
-## 🔧 Synthesis (Vivado)
-
-A Vivado project (`vivado/riscv-cpu/riscv-cpu.xpr`) is included for synthesis and implementation on real hardware. To run it yourself:
-
-```tcl
-# from the Vivado Tcl console
-open_project vivado/riscv-cpu/riscv-cpu.xpr
-launch_runs synth_1
-wait_on_run synth_1
-launch_runs impl_1 -to_step write_bitstream
-wait_on_run impl_1
-```
-
-## 🚧 Roadmap
-
-- [ ] Wire up actual MUL/DIV/REM datapath logic in the ALU (opcodes are reserved, implementation pending)
-- [ ] Pipeline the design (fetch/decode/execute/mem/writeback)
-- [ ] Hazard detection + forwarding once pipelined
-- [ ] Memory-mapped I/O for a real FPGA demo (UART, LEDs, etc.)
-
 ## 📄 License
 
-No license specified yet — add one (e.g. MIT) if you plan to share or accept contributions.
+No license specified yet.
